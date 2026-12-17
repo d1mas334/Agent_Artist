@@ -1,0 +1,8 @@
+{
+  "model": "samoudi/sd-turbo-gguf",
+  "prompt": "A cocoon-like dome of empty pharmaceutical blister packs fused into translucent shell, floating above underlighting that projects cellular shadow constellations on walls, crushed foil pockets untouched, full silhouette centered, tactile texture, square fine-art photograph, cold cyan and bone-white palette, precise gallery lighting.",
+  "seed": 42,
+  "image": "B-proof.png",
+  "sha256": "3138b2a9d5e1a0626e13f6504bf0e7b10b7f09776983492b08d9516f0704e0ed",
+  "signature": "c32021f03b1d1b1a2f60d0efe1e9097491daa6346b320b0f98f1bf9c9a883bbe"
+}

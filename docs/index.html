@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Одно место — Green Cube Gallery</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Cpath fill='%2300694e' d='M18 1 34 10 18 19 2 10Zm-16 12 14.5 8v14L2 27Zm32 0v14l-14.5 8V21Z'/%3E%3C/svg%3E">
+  <meta name="description" content="Три заявки художника на выставку «Бессмертие одноразовых вещей». Пройдите отбор вместе с галеристом.">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="selection/catalog.js"></script>
+  <script defer src="gallery.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="#show"><svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true"><path fill="currentColor" d="M18 1 34 10 18 19 2 10Zm-16 12 14.5 8v14L2 27Zm32 0v14l-14.5 8V21Z"/></svg>Green Cube Gallery</a>
+    <nav><a href="#pictures">Заявки</a><a href="#about">Решение галереи</a></nav>
+  </header>
+  <main id="show">
+    <section class="intro">
+      <div><p class="label">Green Cube · Конкурс эко-арта</p><h1>Одно место</h1></div>
+      <p class="lead">На выставке «Бессмертие одноразовых вещей» осталась одна свободная стена. У художника три заявки. Какую из них вы бы приняли?</p>
+    </section>
+    <section id="pictures" aria-label="Три заявки"></section>
+    <section id="about">
+      <div><p class="label">Финальное заседание</p><h2>Ваш выбор</h2>
+        <div id="choices"></div>
+        <p id="answer" role="status"></p>
+        <button id="reveal">Посмотреть решение без голосования</button>
+      </div>
+      <article id="result" hidden><h2 id="winner"></h2><div id="decision"></div>
+        <details id="protocol"><summary>Первый ответ вне списка заявок</summary><div id="invalid"></div></details>
+      </article>
+      <div id="rules"><p>Критик видит эскиз без названия. Галерист читает заявку, смотрит на работу и решает, стоит ли её выставить. Художник меняет промпт только по запросу галериста.</p>
+        <p>Откройте любую работу, чтобы сравнить версии и прочитать разговор. Галерист готов рассмотреть до трёх версий каждой картины и вправе оставить стену пустой.</p>
+        <p class="caption">Художник, критик и покупатель — DeepSeek V4.1 Flash. Галерист — Qwen3.6. Эскизы — SD-Turbo. Картины — Yandex ART.</p></div>
+    </section>
+  </main>
+  <footer><span>Дронов · Агент-художник</span><a href="#show">К заявкам ↑</a></footer>
+  <dialog aria-labelledby="name">
+    <div class="top"><span class="label">Green Cube Gallery</span><button id="close" aria-label="Закрыть картину">Закрыть ×</button></div>
+    <div class="detail">
+      <div class="art">
+        <div id="versions"></div>
+        <div id="pair">
+          <a id="oldFull" target="_blank" rel="noopener"><span id="before" hidden><img id="old" alt=""><span id="oldName"></span></span></a>
+          <a id="full" target="_blank" rel="noopener"><img id="image" alt=""><span id="newName"></span></a>
+        </div>
+        <p class="caption">Нажмите на изображение, чтобы открыть его в полном размере.</p>
+      </div>
+      <div class="story">
+        <h2 id="name"></h2><p class="label" id="material"></p>
+        <p id="status"></p><div id="review"></div>
+        <details><summary>Весь диалог и промпты</summary><div id="branch"></div></details>
+        <button id="next">Следующая заявка →</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

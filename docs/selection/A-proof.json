@@ -1,0 +1,8 @@
+{
+  "model": "samoudi/sd-turbo-gguf",
+  "prompt": "Artistic photograph of a one-meter spiral armor shell made from 300 flattened paper cups with plastic coating, stitched with fishing line, armadillo curled silhouette, visible coffee rings and lip marks, warm underlighting glowing through seams casting vein-like rings on walls, tactile texture, limited warm palette, square format.",
+  "seed": 42,
+  "image": "A-proof.png",
+  "sha256": "f9254519ff6ee11e55db66f75324facda02190753b3d2fe9983f043857d5c206",
+  "signature": "e65b18c9eaa97620ed1f271db3ef58e2c9c25cf18f520dc62c062262eec35154"
+}

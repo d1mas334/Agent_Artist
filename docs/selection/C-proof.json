@@ -1,0 +1,8 @@
+{
+  "model": "samoudi/sd-turbo-gguf",
+  "prompt": "Cocoon sewn from plastic onion nets, rigid tendrils grown from stretched mesh cells, uneven lump wrapped in tags inside, low-key underlighting casting net pattern shadows on walls, grotesque silhouette fully visible, tactile woven plastic texture, muted green and amber palette, square art photograph.",
+  "seed": 42,
+  "image": "C-proof.png",
+  "sha256": "54622c420d47bd030820546d999879cdb8fb29afdd34f1b3d3266fe40be20915",
+  "signature": "3c2c61d1a8b8ba97b527f28987478f1cd7fed0030dfbf2c8304404c9a1973c5f"
+}

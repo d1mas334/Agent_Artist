@@ -1,4 +1,7 @@
 .env
+.artist-cache/
+experiments/
+Agent_Artist_submission.zip
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
