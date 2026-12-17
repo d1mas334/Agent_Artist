@@ -2,7 +2,7 @@
 
 Лабораторная работа «АХ: Агент-художник» · Дронов
 
-[Ноутбук с результатами](Agent_Artist.ipynb) · [Интерактивная галерея](docs/index.html) · [Записи запросов](docs/selection/) · [Запуск](README.md)
+**[Открыть интерактивную выставку «Одно место»](https://d1mas334.github.io/Agent_Artist/)** · [Ноутбук с результатами](Agent_Artist.ipynb) · [Записи запросов](docs/selection/) · [Запуск](README.md)
 
 ## Мотивирующий абзац (Project Statement)
 
